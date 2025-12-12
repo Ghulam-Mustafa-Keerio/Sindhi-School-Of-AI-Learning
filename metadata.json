@@ -1,0 +1,7 @@
+{
+  "name": "Sindhi School of AI Learning",
+  "description": "A next-generation intelligent education agent teaching advanced technology subjects in the Sindhi language.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
