@@ -32,7 +32,7 @@ The application supports 7 distinct modes, each with a unique system prompt and 
 ### Stack
 - **Frontend:** React 19, TypeScript
 - **Styling:** Tailwind CSS (Custom configured with Sindhi-themed colors like `sindh-blue`, `ajrak-red`)
-- **AI Backend:** Google Gemini API (`@google/genai` SDK), specifically using the `gemini-2.5-flash` model.
+- **AI Backend:** Google Gemini API (`@google/genai` SDK), specifically using the `gemini-3.8-flash` model.
 - **Fonts:** `Noto Sans Arabic` for proper Sindhi script rendering.
 
 ### Key Files
@@ -63,7 +63,7 @@ To ensure authority and correctness, the system prompt strictly adheres to speci
 ### Environment Variables
 The application requires an API key to be available in the environment:
 ```env
-API_KEY=your_google_gemini_api_key
+GEMINI_API_KEY=your_google_gemini_api_key
 ```
 
 ### Installation
@@ -74,7 +74,7 @@ API_KEY=your_google_gemini_api_key
     ```
 3.  Run the development server:
     ```bash
-    npm start
+    npx vercel dev
     ```
 
 ## License

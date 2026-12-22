@@ -1,4 +1,4 @@
-import { TeachingMode } from './types';
+import { TeachingMode } from './types.js';
 
 export const SYSTEM_PROMPT_BASE = `
 **Project:** Sindhi School of AI Learning

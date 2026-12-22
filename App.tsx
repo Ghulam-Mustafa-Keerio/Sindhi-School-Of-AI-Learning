@@ -161,8 +161,8 @@ const App: React.FC = () => {
 
       for (const file of files) {
         // Basic validation
-        if (file.size > 5 * 1024 * 1024) {
-           alert(`File ${file.name} is too large. Max 5MB.`);
+        if (file.size > 2.5 * 1024 * 1024) {
+           alert(`File ${file.name} is too large. Max 2.5MB.`);
            continue;
         }
 
